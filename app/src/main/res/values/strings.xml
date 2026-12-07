@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Video Bucle</string>
+    <string name="loading">Cargando videos…</string>
+    <string name="no_videos">No se encontraron videos en el teléfono.</string>
+    <string name="need_permission">La app necesita permiso para ver tus videos.</string>
+    <string name="grant">Dar permiso</string>
+    <string name="speed">Velocidad</string>
+    <string name="rotate">⟳ Girar</string>
+    <string name="repeat_one">🔂 Este</string>
+    <string name="repeat_all">🔁 Todos</string>
+</resources>
