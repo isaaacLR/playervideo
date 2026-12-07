@@ -5,8 +5,28 @@
     <string name="no_videos">No se encontraron videos en el teléfono.</string>
     <string name="need_permission">La app necesita permiso para ver tus videos.</string>
     <string name="grant">Dar permiso</string>
+
+    <string name="hint_select">Mantén presionado para elegir varios</string>
+    <string name="show_list">☰ Lista</string>
+    <string name="show_grid">▦ Cuadrícula</string>
+    <string name="selected_count">%1$d seleccionados</string>
+    <string name="select_all">Todos</string>
+    <string name="play_selected">▶ Reproducir</string>
+    <string name="select_some">Elige al menos un video</string>
+
     <string name="speed">Velocidad</string>
+    <string name="speed_custom">Personalizada…</string>
+    <string name="speed_custom_title">Velocidad personalizada</string>
+    <string name="speed_custom_msg">Escribe un número entre 0.1 y 4 (ej: 1.3)</string>
+    <string name="speed_invalid">Velocidad no válida</string>
+    <string name="apply">Aplicar</string>
+    <string name="cancel">Cancelar</string>
+
     <string name="rotate">⟳ Girar</string>
-    <string name="repeat_one">🔂 Este</string>
-    <string name="repeat_all">🔁 Todos</string>
+    <string name="loop_off">Bucle: no</string>
+    <string name="loop_one">🔂 Este</string>
+    <string name="loop_all">🔁 Todos</string>
+    <string name="toast_loop_off">Bucle desactivado: se pausa al terminar cada video</string>
+    <string name="toast_loop_one">Bucle: repite este video</string>
+    <string name="toast_loop_all">Bucle: repite toda la lista</string>
 </resources>
